@@ -31,6 +31,7 @@ L'esprit de l'application et les règles de respect sont décrits dans la [visio
 | 01 | [Trois places](01-trois-places.md) | Chaque personne reçoit 3 demandes au maximum et y répond sous 48 h. | À tester |
 | 02 | [Le cercle équilibré](02-cercle-equilibre.md) | 55 % d'hommes et 45 % de femmes au maximum d'écart, avec une liste d'attente à l'entrée. | À combiner avec le 01 |
 | 03 | [L'inscription sincère](03-inscription-sincere.md) | Une inscription courte, avec une intention claire et un tri gratuit. | À tester |
+| 04 | [La synthèse](04-synthese.md) | Les meilleures idées des trois concepts, réunies dans un seul parcours. | À valider |
 
 ## Piste écartée
 
